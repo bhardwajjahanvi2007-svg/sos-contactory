@@ -1,0 +1,6 @@
+{
+  "name": "CampusSOS",
+  "description": "Emergency SOS Contact System helping campus students quickly reach trusted family members and friends with user-confirmed location drafts.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
